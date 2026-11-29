@@ -1,29 +1,12 @@
 {
- "generated": "2026-11-28T14:20+03:00",
+ "generated": "2026-11-29T14:28+03:00",
  "sources": {
   "GAA": {
    "ok": true,
-   "count": 1239
+   "count": 3717
   }
  },
  "tenders": [
-  {
-   "id": "GAA-a876c03a",
-   "title": "Kenya Power Invitation to Tender for Provision of Annual Support and Mainatnce Services for IBM Security Guardium Solutions, Procurement of Desktops, Registration of Suppliers for Provision of Various Goods for a Period of 2 yrs in South Nyanza Region",
-   "entity": "Kenya Power",
-   "el": "Unknown",
-   "close": "2026-10-30T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/Kenya%20Power%20Invitation%20to%20Tender%20for%20Provision%20of%20AnnualSupport%20and%20Mainatnce%20Services%20for%20IBM%20Security%20Guardium%20Solutions%20and%20Registration%20of%20Suppliers%20for%20Provision%20of%20Various%20Goods%20%20for%20a%20Period%20of%202%20years%20in%20South%20Nyanza%20Region.pdf",
-   "tags": [
-    "Supplier registration",
-    "Notice not read",
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-16"
-  },
   {
    "id": "GAA-dd4f6bb0",
    "title": "The Digital Health Agency Tender Invitation for Framework Agreement for Supplying, Installing, Testing and Commissioning of Low Earth Orbit Satellite Solution",
