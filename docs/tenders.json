@@ -1,42 +1,12 @@
 {
- "generated": "2026-12-03T04:35+03:00",
+ "generated": "2026-12-04T06:53+03:00",
  "sources": {
   "GAA": {
-   "ok": true,
-   "count": 3723
+   "ok": false,
+   "error": "500 Server Error: Internal Server Error for url: https://gaa.go.ke/index.php/all-tenders?page=1"
   }
  },
  "tenders": [
-  {
-   "id": "GAA-4469d61b",
-   "title": "Micro And Small Enterprises Authority Request For Expressions Of Interest Consulting Services For The Provision Of Business Development Service Cohort 3&4",
-   "entity": "Micro and Small Enterprises Authority (MSEA)",
-   "el": "Unknown",
-   "close": "2026-11-03T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/Micro%20And%20Small%20Enterprises%20Authority%20Request%20For%20Expressions%20Of%20Interest%20Consulting%20Services%20For%20The%20Provision%20Of%20Business%20Development%20Service%20Cohort%203%264.pdf",
-   "tags": [
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "GAA-b5ebf78e",
-   "title": "The Judiciary Tender Notice Invitation for Proposed Completion of Voi Law Courts and Proposed Refurbishment of Judiciary Executive Offices at Kenya National Library",
-   "entity": "The Judiciary",
-   "el": "Unknown",
-   "close": "2026-11-03T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/The%20Judiciary%20Tender%20Notice%20Invitation%20for%20Proposed%20Completion%20of%20Voi%20Law%20Courts%20and%20Proposed%20Refurbishment%20of%20Judiciary%20Ex-%20ecutive%20Offices%20at%20Kenya%20National%20Library%20.pdf",
-   "tags": [
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-24"
-  },
   {
    "id": "GAA-9e1715bc",
    "title": "Kenya Agricultural & Livestock Research Organization Specific Procurement Notice",
