@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T20:42+03:00",
+ "generated": "2026-12-11T21:59+03:00",
  "sources": {
   "GAA": {
    "ok": true,
-   "count": 3768
+   "count": 3777
   }
  },
  "tenders": [
@@ -515,6 +515,21 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "GAA-d87d3694",
+   "title": "State Department for Irrigation, Invitation to Tender",
+   "entity": "State Department for Irrigation, Ministry of Water, Sanitation And Irrigation",
+   "el": "Unknown",
+   "close": "2026-12-17T10:00:00+03:00",
+   "time_known": false,
+   "src": "GAA",
+   "url": "https://gaa.go.ke/index.php/all-tenders",
+   "notice": "https://gaa.go.ke/sites/default/files/2026-12/State%20Department%20for%20Irrigation%2C%20Invitation%20to%20Tender%20.pdf",
+   "tags": [
+    "Closing time not stated"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "GAA-52e36363",
    "title": "Affordable Housing Board Request for Proposal to Carry Out the implementation and updating the Social Economic Impact Assessment of the Affordable Housing Program",
    "entity": "Affordable Housing Board (AHB)",
@@ -529,6 +544,22 @@
     "Closing time not stated"
    ],
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GAA-657c1645",
+   "title": "The National Government Affirmative Action Fund Invitation For Tender for Supply And Delivery Of Sanitary Towels To Public Primary And Junior Secondary Schools By Local Manufacturers And AGPO Categories",
+   "entity": "The National Government Affirmative Action Fund (NGAAF)",
+   "el": "Unknown",
+   "close": "2026-12-22T10:00:00+03:00",
+   "time_known": false,
+   "src": "GAA",
+   "url": "https://gaa.go.ke/index.php/all-tenders",
+   "notice": "https://gaa.go.ke/sites/default/files/2026-12/The%20National%20Government%20Affirmative%20Action%20Fund%20Invitation%20For%20Tender%20for%20Supply%20And%20Delivery%20Of%20Sanitary%20Towels%20To%20Public%20Primary%20And%20Junior%20Secondary%20Schools%20By%20Local%20Manufacturers%20And%20AGPO%20Categories.pdf",
+   "tags": [
+    "Education",
+    "Closing time not stated"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "GAA-2f968286",
@@ -607,6 +638,22 @@
     "Closing time not stated"
    ],
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "GAA-105c09d6",
+   "title": "State Department for Roads Request for Bids-Small Works for Proposed Refurbishment of Block E at Kenya Institute of Highways and Building Technology for Kenya Engineering Technology Registration Board",
+   "entity": "State Department for Roads, Ministry of Roads and Transport",
+   "el": "Unknown",
+   "close": "2027-01-07T10:00:00+03:00",
+   "time_known": false,
+   "src": "GAA",
+   "url": "https://gaa.go.ke/index.php/all-tenders",
+   "notice": "https://gaa.go.ke/sites/default/files/2026-12/State%20Department%20for%20Roads%20Request%20Bid%20for%20Proposed%20Refurbishment%20of%20Block%20E%20at%20Kenya%20Institute%20of%20Highways%20and%20Building%20Technology%20for%20Kenya%20Engineering%20Technology%20Reg%20Board%20.pdf",
+   "tags": [
+    "Education",
+    "Closing time not stated"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "GAA-73b8ac4a",
