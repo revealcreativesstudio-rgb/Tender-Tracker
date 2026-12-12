@@ -1,122 +1,12 @@
 {
- "generated": "2026-12-11T21:59+03:00",
+ "generated": "2026-12-12T20:43+03:00",
  "sources": {
   "GAA": {
    "ok": true,
-   "count": 3777
+   "count": 1259
   }
  },
  "tenders": [
-  {
-   "id": "GAA-28f65801",
-   "title": "Tender Notices for the County Commissioner Lamu-County",
-   "entity": "The County Commissioner Lamu-County",
-   "el": "Unknown",
-   "close": "2026-11-12T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-11/Tender%20Notices%20for%20the%20County%20Commissioner%20Lamu-County_0.pdf",
-   "tags": [
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-11-13"
-  },
-  {
-   "id": "GAA-5fa94656",
-   "title": "State Department For Devolution EOI for Individual Consultant-Individual Consultant- Program Implementation Officer KDSP II Key Result Area 1 (Sustainable Financing and Expenditure Management)",
-   "entity": "State Department for Devolution",
-   "el": "Unknown",
-   "close": "2026-11-12T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/State%20Department%20For%20Devolution%20EOI%20for%20Individual%20Consultant-Individual%20Consultant-%20Program%20Implementation%20Officer%20KDSP%20II%20Key%20Result%20Area%201%20%28Sustainable%20Financing%20and%20Expenditure%20Management%29%20.pdf",
-   "tags": [
-    "Consultancy",
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "GAA-6d7aece0",
-   "title": "State Department For Devolution EOI for Individual Consultant- Program Implementation Officer KDSP II Key Result Area 2 (Intergovernmental Coordination, Institutional Performance, and Human Resource Management",
-   "entity": "State Department for Devolution",
-   "el": "Unknown",
-   "close": "2026-11-12T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/State%20Department%20For%20Devolution%20EOI%20for%20Individual%20Consultant-%20Program%20Implementation%20Officer%20KDSP%20II%20Key%20Result%20Area%202%20%28Intergovernmental%20Coordination%2C%20Institutional%20Performance%2C%20and%20Human%20Resource%20Management.pdf",
-   "tags": [
-    "Consultancy",
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "GAA-726fa559",
-   "title": "State Department For Devolution Request For Expression Of Interest for Individual Consultant-Program Implementation Officer KDSP II Key Result Area 3 Over- sight, Participation and Accountability",
-   "entity": "State Department for Devolution",
-   "el": "Unknown",
-   "close": "2026-11-12T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/State%20Department%20For%20Devolution%20Request%20For%20Expression%20Of%20Interest%20for%20Individual%20Consultant-Program%20Implementation%20Officer%20KDSP%20II%20Key%20Result%20Area%203%20Over-%20sight%2C%20Participation%20and%20Accountability.pdf",
-   "tags": [
-    "Consultancy",
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "GAA-e5d8cb4e",
-   "title": "State Department For Devolution Request For Expression Of Interest Individual Consultant Selection To Design A Model For County Assembly Fiscal Bureau And Development Of a Framework And Guidelines On County Fiscal Bureaus",
-   "entity": "State Department for Devolution",
-   "el": "Unknown",
-   "close": "2026-11-12T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/State%20Department%20For%20Devolution%20Request%20For%20Expression%20Of%20Interest%20Individual%20Consultant%20Selection%20To%20Design%20A%20Model%20For%20County%20Assembly%20Fiscal%20Bureau%20And%20Development%20Of%20a%20Framework%20And%20Guidelines%20On%20County%20Fiscal%20Bureaus%20.pdf",
-   "tags": [
-    "Consultancy",
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "GAA-cc326dec",
-   "title": "State Department For Devolution Request For Expression Of Interest Individual Consultant Selection To  Design And Develop A County Assembly Resolution Tracking Tool",
-   "entity": "State Department for Devolution",
-   "el": "Unknown",
-   "close": "2026-11-12T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/State%20Department%20For%20Devolution%20Request%20For%20Expression%20Of%20Interest%20Individual%20Consultant%20Selection%20To%20%20Design%20And%20Develop%20A%20County%20Assembly%20Resolution%20Tracking%20Tool%20.pdf",
-   "tags": [
-    "Consultancy",
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "GAA-7661fe7a",
-   "title": "ICTA Specific Procurement Notice (SPN) Request for Bids Supply, Delivery, Installation and Commissioning of 300 Public Wifi Hots Spot",
-   "entity": "Informations and Communications Technology Authority (ICTA)",
-   "el": "Unknown",
-   "close": "2026-11-12T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/ICTA%20Specific%20Procurement%20Notice%20%28SPN%29%20Request%20for%20Bids%20Supply%2C%20Delivery%2C%20Installation%20and%20Commissioning%20of%20300%20Public%20Wifi%20Hots%20Spot%20.pdf",
-   "tags": [
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-06"
-  },
   {
    "id": "GAA-5eab9474",
    "title": "The Kenya National Commission for UNESCO Invitation to Tender for Provision for Group Personal Accident and Group Life Insurance Cover and Staff Medical (In/Out Patient) Insurance Cover",
@@ -523,7 +413,7 @@
    "time_known": false,
    "src": "GAA",
    "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/sites/default/files/2026-12/State%20Department%20for%20Irrigation%2C%20Invitation%20to%20Tender%20.pdf",
+   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-12/State%20Department%20for%20Irrigation%2C%20Invitation%20to%20Tender%20.pdf",
    "tags": [
     "Closing time not stated"
    ],
@@ -554,7 +444,7 @@
    "time_known": false,
    "src": "GAA",
    "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/sites/default/files/2026-12/The%20National%20Government%20Affirmative%20Action%20Fund%20Invitation%20For%20Tender%20for%20Supply%20And%20Delivery%20Of%20Sanitary%20Towels%20To%20Public%20Primary%20And%20Junior%20Secondary%20Schools%20By%20Local%20Manufacturers%20And%20AGPO%20Categories.pdf",
+   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-12/The%20National%20Government%20Affirmative%20Action%20Fund%20Invitation%20For%20Tender%20for%20Supply%20And%20Delivery%20Of%20Sanitary%20Towels%20To%20Public%20Primary%20And%20Junior%20Secondary%20Schools%20By%20Local%20Manufacturers%20And%20AGPO%20Categories.pdf",
    "tags": [
     "Education",
     "Closing time not stated"
@@ -648,7 +538,7 @@
    "time_known": false,
    "src": "GAA",
    "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/sites/default/files/2026-12/State%20Department%20for%20Roads%20Request%20Bid%20for%20Proposed%20Refurbishment%20of%20Block%20E%20at%20Kenya%20Institute%20of%20Highways%20and%20Building%20Technology%20for%20Kenya%20Engineering%20Technology%20Reg%20Board%20.pdf",
+   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-12/State%20Department%20for%20Roads%20Request%20Bid%20for%20Proposed%20Refurbishment%20of%20Block%20E%20at%20Kenya%20Institute%20of%20Highways%20and%20Building%20Technology%20for%20Kenya%20Engineering%20Technology%20Reg%20Board%20.pdf",
    "tags": [
     "Education",
     "Closing time not stated"
