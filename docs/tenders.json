@@ -1,28 +1,12 @@
 {
- "generated": "2026-12-25T12:52+03:00",
+ "generated": "2026-12-26T12:25+03:00",
  "sources": {
   "GAA": {
    "ok": true,
-   "count": 3873
+   "count": 3876
   }
  },
  "tenders": [
-  {
-   "id": "GAA-513ed05d",
-   "title": "KeNHA Specific Procurement for Upgrading to Bitumen Standards of Selected Link Roads and Construction of 2 Footbridges within Meru Town",
-   "entity": "Kenya National Highways Authority (KeNHA)",
-   "el": "Unknown",
-   "close": "2026-11-26T10:00:00+03:00",
-   "time_known": false,
-   "src": "GAA",
-   "url": "https://gaa.go.ke/index.php/all-tenders",
-   "notice": "https://gaa.go.ke/index.php/sites/default/files/2026-10/KeNHA%20Specific%20Procurement%20for%20Upgrading%20to%20Bitumen%20Standards%20of%20Selected%20Link%20Roads%20and%20Construction%20of%202%20Footbridges%20within%20Meru%20Town_0.pdf",
-   "tags": [
-    "Notice not read",
-    "Closing time not stated"
-   ],
-   "first_seen": "2026-10-16"
-  },
   {
    "id": "GAA-c8ce1e34",
    "title": "Office of the Registrar of Political Parties Open Tender Notice For Motor Vehicle",
@@ -840,6 +824,22 @@
     "Closing time not stated"
    ],
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "GAA-16a9fd3b",
+   "title": "ST. Mary’s Girls Secondary School-Thigio  Tender notice 2026",
+   "entity": "ST. Mary’s Girls Secondary School-Thigio",
+   "el": "Unknown",
+   "close": "2027-01-27T10:00:00+03:00",
+   "time_known": false,
+   "src": "GAA",
+   "url": "https://gaa.go.ke/index.php/all-tenders",
+   "notice": "https://gaa.go.ke/sites/default/files/2026-12/ST.%20Mary%E2%80%99s%20Girls%20Secondary%20School-Thigio%20%20Tender%20notice%202026_1.pdf",
+   "tags": [
+    "Education",
+    "Closing time not stated"
+   ],
+   "first_seen": "2026-12-26"
   },
   {
    "id": "GAA-5a6734eb",
